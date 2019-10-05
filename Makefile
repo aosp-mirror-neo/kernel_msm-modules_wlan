@@ -1,7 +1,7 @@
 default: all
 
 KBUILD_OPTIONS := WLAN_ROOT=$(shell cd $(KERNEL_SRC); readlink -e $(M))
-KBUILD_OPTIONS += MODNAME?=wlan
+KBUILD_OPTIONS += MODNAME?=pronto_wlan
 
 WLAN_CHIPSET := pronto
 WLAN_SELECT := CONFIG_PRONTO_WLAN=m
