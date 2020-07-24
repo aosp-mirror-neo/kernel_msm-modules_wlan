@@ -14472,10 +14472,10 @@ static int hdd_driver_init( void)
 #endif
 
 #ifdef HAVE_CBC_DONE
-   while (!wcnss_cbc_complete() && 10 >= ++max_cbc_retries) {
+   while (!wcnss_cbc_complete() && 3 >= ++max_cbc_retries) {
        msleep(1000);
    }
-   if (max_cbc_retries >= 10) {
+   if (max_cbc_retries >= 3) {
       hddLog(VOS_TRACE_LEVEL_FATAL, "%s:CBC not completed", __func__);
    }
 #endif
